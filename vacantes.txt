@@ -1,6 +1,11 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1555111	Direc. Regional Educacion Coto	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Central San Jose (Golfito)	0	01/02/2027	31/01/2028	1/12/26, 7:30 a. m.
+1560828	Direc. Regional Educacion Coto	Profesor De Enseñanza Media (G. De E.)	Inglés	Colegio Nocturno De Guaycara	30	01/02/2027	31/07/2029	1/12/26, 8:00 a. m.
 1566338	Direc. Regional Educacion De Sarapiqui	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	San Jose Rio Sucio(Pto.Viejo)	0	04/01/2027	31/07/2031	30/11/26, 9:00 a. m.
+1560793	Direc. Regional Educacion Desamparados	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Rvdo Francisco Schmitz	0	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
+1560808	Direc. Regional Educacion Desamparados	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Danza/Danza	Liceo De Higuito	15	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
+1560811	Direc. Regional Educacion Desamparados	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Teatro	Liceo De Higuito	15	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
 1554894	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Refrigeración Y Aire Acondicionado	C.T.P. De Corralillo	14	01/02/2027	31/01/2028	16/11/26, 7:01 a. m.
 1564670	Direc. Regional Educacion Occidente	Profesor De Enseñanza Media (G. De E.)	Inglés	C.T.P Santo Cristo De Esquipulas	20	01/02/2027	31/01/2028	30/11/26, 8:00 a. m.
 1564677	Direc. Regional Educacion Occidente	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Contabilidad	C.T.P Santo Cristo De Esquipulas	32	01/02/2027	31/01/2028	30/11/26, 11:00 a. m.
+1560779	Direc. Regional Educacion San Jose - Oeste	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Ezequiel Morales Aguilar	0	01/02/2027	31/01/2032	1/12/26, 8:00 a. m.
