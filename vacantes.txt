@@ -12,7 +12,10 @@
 1564054	Direc. Regional Educacion Central Del Pacífico	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Parrita (Parrita)	0	01/02/2027	31/01/2029	2/12/26, 8:00 a. m.
 1564853	Direc. Regional Educacion Central Del Pacífico	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Finca Roncador (Quepos)	0	01/02/2027	22/03/2027	2/12/26, 8:00 a. m.
 1566338	Direc. Regional Educacion De Sarapiqui	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	San Jose Rio Sucio(Pto.Viejo)	0	04/01/2027	31/07/2031	30/11/26, 9:00 a. m.
+1567070	Direc. Regional Educacion Desamparados	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Diseño De Productos Industriales Textiles	C.T.P. Mons.Victor Ml.Sanabria	20	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
+1567075	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P. De Guacimo	0	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
 1566180	Direc. Regional Educacion Heredia	Profesor De Enseñanza Especial (G.De E.)	Enseñanza Especial . Problemas De Aprendizaje	Esc. Fidel Chaves	40	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
+1566420	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Francés	Liceo Regional De Flores	44	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
 1566985	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	San Jose (San Josecito)	0	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1566990	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Ing Manuel Benavides R.	42	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1567013	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	Ctp Santo Domingo	20	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
