@@ -21,11 +21,11 @@
 1566180	Direc. Regional Educacion Heredia	Profesor De Enseñanza Especial (G.De E.)	Enseñanza Especial . Problemas De Aprendizaje	Esc. Fidel Chaves	40	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
 1566420	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Francés	Liceo Regional De Flores	44	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
 1566985	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	San Jose (San Josecito)	0	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
+1566990	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Ing Manuel Benavides R.	42	01/02/2027	31/01/2028	2/12/26, 4:30 p. m.
 1567105	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Fidel Chaves Murillo	0	01/02/2027	31/07/2032	2/12/26, 9:00 a. m.
 1567207	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Braulio Morales Cerv.(Heredia)	0	01/02/2027	31/01/2032	2/12/26, 10:00 a. m.
 1567230	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Artes Plásticas/Artes Plásticas	Braulio Morales Cerv.(Heredia)	0	01/02/2027	30/11/2027	2/12/26, 10:30 a. m.
 1567235	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Jose Figueres Ferrer(Mercedes)	0	01/02/2027	31/01/2028	2/12/26, 10:30 a. m.
-1567263	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Ejecutivo Comercial Y De Servicio Al Cliente	C.T.P. De Flores	40	01/02/2027	31/01/2028	2/12/26, 3:00 p. m.
 1567373	Direc. Regional Educacion Heredia	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P. De Ulloa	0	01/02/2027	01/08/2028	2/12/26, 1:00 p. m.
 1567465	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Samuel Saenz Flores	18	01/02/2027	31/01/2028	2/12/26, 2:30 p. m.
 1566935	Direc. Regional Educacion Limon	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Penshurt (Limon)	0	07/12/2026	22/02/2027	2/12/26, 7:00 a. m.
