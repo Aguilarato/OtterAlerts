@@ -1,19 +1,39 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
-1560828	Direc. Regional Educacion Coto	Profesor De Enseñanza Media (G. De E.)	Inglés	Colegio Nocturno De Guaycara	30	01/02/2027	31/07/2029	1/12/26, 8:00 a. m.
+1564228	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Carlos J.Peralta Echeverria	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
+1564237	Direc. Regional Educacion Cartago	Orientador 3	Sin Especialidad T-Ii	Colegio San Luis Gonzaga	0	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1564895	Direc. Regional Educacion Cartago	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Flauta Traversa	Escuela De Musica De Alvarado	16	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1564926	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	El Bosque (San Rafael)	0	01/02/2027	31/07/2028	2/12/26, 8:00 a. m.
+1566444	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Rescate De Ujarraz (Santiago)	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
+1566445	Direc. Regional Educacion Cartago	Profesor De Enseñanza Preescolar (G.De E)	Inglés	Villas De Ayarco	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
+1566447	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Carolina Belleli (San Rafael)	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
+1566448	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Calle Mesen (San Diego)	0	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1567050	Direc. Regional Educacion Cartago	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Sixto Cordero M. (Quebradilla)	0	01/02/2027	31/07/2027	2/12/26, 8:00 a. m.
+1563933	Direc. Regional Educacion Central Del Pacífico	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Colegio Nocturno De La Julieta	15	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1564054	Direc. Regional Educacion Central Del Pacífico	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Parrita (Parrita)	0	01/02/2027	31/01/2029	2/12/26, 8:00 a. m.
+1564853	Direc. Regional Educacion Central Del Pacífico	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Finca Roncador (Quepos)	0	01/02/2027	22/03/2027	2/12/26, 8:00 a. m.
 1566338	Direc. Regional Educacion De Sarapiqui	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	San Jose Rio Sucio(Pto.Viejo)	0	04/01/2027	31/07/2031	30/11/26, 9:00 a. m.
-1560793	Direc. Regional Educacion Desamparados	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Rvdo Francisco Schmitz	0	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
-1560808	Direc. Regional Educacion Desamparados	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Danza/Danza	Liceo De Higuito	15	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
-1560811	Direc. Regional Educacion Desamparados	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Teatro	Liceo De Higuito	15	01/02/2027	31/01/2028	1/12/26, 8:00 a. m.
 1566180	Direc. Regional Educacion Heredia	Profesor De Enseñanza Especial (G.De E.)	Enseñanza Especial . Problemas De Aprendizaje	Esc. Fidel Chaves	40	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
 1566985	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	San Jose (San Josecito)	0	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1566990	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Ing Manuel Benavides R.	42	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
+1567013	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	Ctp Santo Domingo	20	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
 1566935	Direc. Regional Educacion Limon	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Penshurt (Limon)	0	07/12/2026	22/02/2027	2/12/26, 7:00 a. m.
 1554894	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Refrigeración Y Aire Acondicionado	C.T.P. De Corralillo	14	01/02/2027	31/01/2028	16/11/26, 7:01 a. m.
-1564670	Direc. Regional Educacion Occidente	Profesor De Enseñanza Media (G. De E.)	Inglés	C.T.P Santo Cristo De Esquipulas	20	01/02/2027	31/01/2028	30/11/26, 8:00 a. m.
 1564677	Direc. Regional Educacion Occidente	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Contabilidad	C.T.P Santo Cristo De Esquipulas	32	01/02/2027	31/01/2028	30/11/26, 11:00 a. m.
+1565567	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Jicaral	4	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1565885	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Paquera	2	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1565984	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Cobano	4	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1566000	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Producción Agrícola Y Pecuaria	C.T.P. De Jicaral	20	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1566018	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	C.T.P. De Jicaral	40	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1563521	Direc. Regional Educacion Puntarenas	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Villa Bruselas	0	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1565284	Direc. Regional Educacion Puntarenas	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Jose Francisco Perez Muñoz	0	10/12/2026	31/07/2030	2/12/26, 8:00 a. m.
+1565364	Direc. Regional Educacion Puntarenas	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Jose Marti	2	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
+1566008	Direc. Regional Educacion Puntarenas	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Linda Vista	0	01/02/2027	31/01/2031	2/12/26, 8:00 a. m.
 1565850	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Producción Agrícola Y Pecuaria	Ctp De Platanar	16	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1565905	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	San Jose La Montaña(C.Quesada)	0	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
 1566317	Direc. Regional Educacion San Carlos	Asistente De Servicios De Educacion Especial	Sin Especialidad T-Ii	Ens Esp Amanda Alvarez De Ugal	0	01/02/2027	31/07/2031	2/12/26, 7:00 a. m.
 1566319	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Liceo Santa Rita	36	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1566321	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Ctp Pital	24	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
-1560779	Direc. Regional Educacion San Jose - Oeste	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Ezequiel Morales Aguilar	0	01/02/2027	31/01/2032	1/12/26, 8:00 a. m.
+1564727	Direc. Regional Educacion San Jose - Norte	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Patio De Agua	0	01/02/2027	31/01/2029	2/12/26, 8:00 a. m.
+1566771	Direc. Regional Educacion San Jose - Norte	Profesor De Enseñanza Preescolar (G.De E)	Sin Especialidad T-Ii	J.N. Porfirio Brenes Castro	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
+1566775	Direc. Regional Educacion San Jose - Norte	Asistente De Servicios De Educacion Especial	Sin Especialidad T-I	Neuro Psquiatrico Infantil	0	01/02/2027	31/07/2031	2/12/26, 8:00 a. m.
+1566455	Direc. Regional Educacion Zona Norte-Norte	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Caño Ciego (San Jorge)	0	01/02/2027	31/07/2028	2/12/26, 8:00 a. m.
