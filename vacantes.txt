@@ -19,9 +19,8 @@
 1565730	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Manuel Maria Gutierrez Z.	0	01/02/2027	23/03/2027	2/12/26, 1:00 p. m.
 1567075	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P. De Guacimo	0	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
 1567103	Direc. Regional Educacion Guapiles	Auxiliar Administrativo	Sin Especialidad T-Ii	Cindea San Antonio Del Humo	0	01/02/2027	31/01/2029	2/12/26, 9:00 a. m.
-1566180	Direc. Regional Educacion Heredia	Profesor De Enseñanza Especial (G.De E.)	Enseñanza Especial . Problemas De Aprendizaje	Esc. Fidel Chaves	40	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
 1566420	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Francés	Liceo Regional De Flores	44	01/02/2027	31/01/2028	2/12/26, 8:30 a. m.
-1566985	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	San Jose (San Josecito)	0	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
+1567013	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	Ctp Santo Domingo	20	01/02/2027	31/01/2028	3/12/26, 7:00 a. m.
 1567105	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Fidel Chaves Murillo	0	01/02/2027	31/07/2032	2/12/26, 9:00 a. m.
 1567207	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Braulio Morales Cerv.(Heredia)	0	01/02/2027	31/01/2032	2/12/26, 10:00 a. m.
 1567230	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Artes Plásticas/Artes Plásticas	Braulio Morales Cerv.(Heredia)	0	01/02/2027	30/11/2027	2/12/26, 10:30 a. m.
@@ -29,7 +28,11 @@
 1567263	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Ejecutivo Comercial Y De Servicio Al Cliente	C.T.P. De Flores	40	01/02/2027	31/01/2028	3/12/26, 6:30 a. m.
 1567373	Direc. Regional Educacion Heredia	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P. De Ulloa	0	01/02/2027	01/08/2028	2/12/26, 1:00 p. m.
 1567465	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Samuel Saenz Flores	18	01/02/2027	31/01/2028	2/12/26, 2:30 p. m.
-1566935	Direc. Regional Educacion Limon	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Penshurt (Limon)	0	07/12/2026	22/02/2027	2/12/26, 7:00 a. m.
+1557652	Direc. Regional Educacion Limon	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	La Margarita (Batan)	0	01/02/2027	31/01/2028	3/12/26, 7:00 a. m.
+1562252	Direc. Regional Educacion Limon	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Teatro	Cindea Herediana	35	01/02/2027	31/01/2028	3/12/26, 7:00 a. m.
+1563854	Direc. Regional Educacion Limon	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Justo A. Facio (Siquirres)	0	01/02/2027	31/01/2032	3/12/26, 7:00 a. m.
+1566927	Direc. Regional Educacion Limon	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Manzanillo (Sixaola)	0	01/02/2027	31/01/2032	3/12/26, 7:00 a. m.
+1567567	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Liceo De Venecia	20	01/02/2027	31/01/2028	3/12/26, 7:00 a. m.
 1565438	Direc. Regional Educacion Occidente	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Salustio Camacho M. (Palmira)	0	25/01/2027	23/07/2027	2/12/26, 9:00 a. m.
 1567354	Direc. Regional Educacion Occidente	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Dr. Ricardo Moreno Cañas	0	01/02/2027	31/01/2028	2/12/26, 1:00 p. m.
 1565567	Direc. Regional Educacion Peninsular	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Jicaral	4	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
@@ -41,11 +44,6 @@
 1565284	Direc. Regional Educacion Puntarenas	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Jose Francisco Perez Muñoz	0	10/12/2026	31/07/2030	2/12/26, 8:00 a. m.
 1565364	Direc. Regional Educacion Puntarenas	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Jose Marti	2	01/02/2027	31/01/2028	2/12/26, 8:00 a. m.
 1566008	Direc. Regional Educacion Puntarenas	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Linda Vista	0	01/02/2027	31/01/2031	2/12/26, 8:00 a. m.
-1565850	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Producción Agrícola Y Pecuaria	Ctp De Platanar	16	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
-1565905	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	San Jose La Montaña(C.Quesada)	0	01/02/2027	31/01/2032	2/12/26, 7:00 a. m.
-1566317	Direc. Regional Educacion San Carlos	Asistente De Servicios De Educacion Especial	Sin Especialidad T-Ii	Ens Esp Amanda Alvarez De Ugal	0	01/02/2027	31/07/2031	2/12/26, 7:00 a. m.
-1566319	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Liceo Santa Rita	36	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
-1566321	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Ctp Pital	24	01/02/2027	31/01/2028	2/12/26, 7:00 a. m.
 1567188	Direc. Regional Educacion San Jose - Central	Conserje De Centro Educativo	Sin Especialidad T-I	San Felipe (San Felipe)	0	01/02/2027	31/01/2032	2/12/26, 1:00 p. m.
 1564727	Direc. Regional Educacion San Jose - Norte	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Patio De Agua	0	01/02/2027	31/01/2029	2/12/26, 8:00 a. m.
 1566771	Direc. Regional Educacion San Jose - Norte	Profesor De Enseñanza Preescolar (G.De E)	Sin Especialidad T-Ii	J.N. Porfirio Brenes Castro	0	01/02/2027	31/01/2032	2/12/26, 8:00 a. m.
