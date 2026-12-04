@@ -1,3 +1,5 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1568488	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Inglés	Liceo Rural Bahia Drake	40	01/02/2027	31/01/2028	4/12/26, 10:00 a. m.
+1568673	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Liceo San Antonio	40	01/02/2027	31/01/2032	4/12/26, 12:00 p. m.
 1568183	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Química	Liceo Aeropuerto	12	01/02/2027	01/04/2027	3/12/26, 3:00 p. m.
+1568698	Direc. Regional Educacion Perez Zeledon	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Republica Mexico (Cajon)	0	08/12/2026	31/01/2027	4/12/26, 12:00 p. m.
