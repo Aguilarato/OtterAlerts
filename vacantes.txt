@@ -4,6 +4,7 @@
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	7/12/26, 7:00 a. m.
 1568718	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Finca De Alajuela	3	01/02/2027	31/01/2028	4/12/26, 12:30 p. m.
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	7/12/26, 7:00 a. m.
+1568433	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Los Diamantes (Guapiles)	0	01/02/2027	01/04/2027	7/12/26, 11:00 a. m.
 1568611	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Las Colinas	0	01/02/2027	30/04/2027	7/12/26, 7:00 a. m.
 1568673	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Liceo San Antonio	40	01/02/2027	31/01/2032	4/12/26, 12:00 p. m.
 1569049	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Cindea Rio Jimenez	44	01/02/2027	31/01/2028	7/12/26, 9:00 a. m.
