@@ -6,6 +6,7 @@
 1568433	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Los Diamantes (Guapiles)	0	01/02/2027	01/04/2027	7/12/26, 11:00 a. m.
 1568611	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Las Colinas	0	01/02/2027	30/04/2027	7/12/26, 7:00 a. m.
 1569049	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Cindea Rio Jimenez	44	01/02/2027	31/01/2028	7/12/26, 9:00 a. m.
+1569307	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Huetar (Cariari)	0	09/12/2026	28/03/2027	7/12/26, 1:00 p. m.
 1565658	Direc. Regional Educacion Heredia	Cocinero	Sin Especialidad T-I	Ruben Dario (Santa Rosa)	0	01/02/2027	31/07/2031	7/12/26, 8:30 a. m.
 1568975	Direc. Regional Educacion Heredia	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Liceo Rural Vara Blanca	0	07/12/2026	31/07/2031	7/12/26, 7:00 a. m.
 1568976	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Exp. Bilingue Belen	5	01/02/2027	10/03/2027	7/12/26, 7:00 a. m.
