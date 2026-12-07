@@ -8,6 +8,7 @@
 1567904	Direc. Regional Educacion Cañas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Tilaran	4	01/02/2027	31/01/2028	7/12/26, 2:00 p. m.
 1568118	Direc. Regional Educacion Cañas	Conserje De Centro Educativo	Sin Especialidad T-I	San Francisco (Juntas)	0	01/02/2027	31/07/2031	7/12/26, 9:00 a. m.
 1568628	Direc. Regional Educacion De Sarapiqui	Conserje De Centro Educativo	Sin Especialidad T-I	Liceo Rural La Conquista	0	04/01/2027	31/07/2027	7/12/26, 7:00 a. m.
+1569551	Direc. Regional Educacion De Sarapiqui	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	San Jose Rio Sucio(Pto.Viejo)	0	01/02/2027	31/07/2028	7/12/26, 4:00 p. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	7/12/26, 7:00 a. m.
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	7/12/26, 7:00 a. m.
 1568433	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Los Diamantes (Guapiles)	0	01/02/2027	01/04/2027	7/12/26, 11:00 a. m.
