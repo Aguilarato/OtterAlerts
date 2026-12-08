@@ -23,6 +23,10 @@
 1569033	Direc. Regional Educacion Liberia	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ctp Barrio Irvin	0	09/12/2026	31/01/2031	7/12/26, 8:30 a. m.
 1558683	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo De Venecia	22	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1566917	Direc. Regional Educacion Los Santos	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Llano Bonito	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
+1568690	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo De Bocas De Nosara	16	01/02/2027	31/01/2028	8/12/26, 10:00 a. m.
+1568693	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo De Bocas De Nosara	6	01/02/2027	31/01/2028	8/12/26, 10:00 a. m.
+1568742	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Informática Educativa .Informática Para Iii Y Iv Ciclos	Liceo De Bocas De Nosara	10	01/02/2027	31/01/2028	8/12/26, 10:00 a. m.
+1568786	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Bocas De Nosara	3	01/02/2027	31/01/2028	8/12/26, 10:00 a. m.
 1568367	Direc. Regional Educacion Occidente	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P Zarcero	0	01/02/2027	31/07/2032	8/12/26, 9:00 a. m.
 1568849	Direc. Regional Educacion Occidente	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	El Rosario (Rosario)	0	01/02/2027	31/01/2032	8/12/26, 8:30 a. m.
 1569345	Direc. Regional Educacion Occidente	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ens. Esp. Reh. De San Ramon	0	09/12/2026	30/07/2030	7/12/26, 1:34 p. m.
