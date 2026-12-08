@@ -11,6 +11,7 @@
 1569336	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Instrumento De Percusión	Escuelas De Musica Cañas	22	01/02/2027	31/01/2028	8/12/26, 9:00 a. m.
 1568027	Direc. Regional Educacion Coto	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	C.T.P. Carlos Ml. Vicente C.	4	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1568044	Direc. Regional Educacion Coto	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	C.T.P. Carlos Ml. Vicente C.	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
+1569808	Direc. Regional Educacion Coto	Conserje De Centro Educativo	Sin Especialidad T-I	La Union (Limoncito)	0	01/02/2027	31/01/2031	8/12/26, 1:00 p. m.
 1569551	Direc. Regional Educacion De Sarapiqui	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	San Jose Rio Sucio(Pto.Viejo)	0	01/02/2027	31/07/2028	7/12/26, 4:00 p. m.
 1569552	Direc. Regional Educacion De Sarapiqui	Orientador 1	Sin Especialidad T-Ii	Liceo Rural Union Del Toro	0	01/02/2027	31/07/2031	8/12/26, 9:00 a. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
@@ -21,7 +22,6 @@
 1568647	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea De Guacimo	18	01/02/2027	31/01/2028	8/12/26, 11:00 a. m.
 1569049	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Cindea Rio Jimenez	44	01/02/2027	31/01/2028	7/12/26, 9:00 a. m.
 1569307	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Huetar (Cariari)	0	09/12/2026	28/03/2027	7/12/26, 1:00 p. m.
-1569033	Direc. Regional Educacion Liberia	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ctp Barrio Irvin	0	09/12/2026	31/01/2031	7/12/26, 8:30 a. m.
 1558683	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo De Venecia	22	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1569582	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea De 28 Millas	22	01/02/2027	31/01/2028	8/12/26, 12:01 p. m.
 1566917	Direc. Regional Educacion Los Santos	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Llano Bonito	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
