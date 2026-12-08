@@ -7,21 +7,24 @@
 1567894	Direc. Regional Educacion Cañas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea La Palma	6	01/02/2027	31/01/2028	7/12/26, 2:00 p. m.
 1567898	Direc. Regional Educacion Cañas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Bebedero	2	01/02/2027	31/01/2028	7/12/26, 2:00 p. m.
 1567904	Direc. Regional Educacion Cañas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Tilaran	4	01/02/2027	31/01/2028	7/12/26, 2:00 p. m.
-1568118	Direc. Regional Educacion Cañas	Conserje De Centro Educativo	Sin Especialidad T-I	San Francisco (Juntas)	0	01/02/2027	31/07/2031	7/12/26, 9:00 a. m.
 1569329	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Violín	Escuelas De Musica Cañas	8	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1569330	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Clarinete	Escuelas De Musica Cañas	8	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
+1569336	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Instrumento De Percusión	Escuelas De Musica Cañas	22	01/02/2027	31/01/2028	8/12/26, 9:00 a. m.
 1568027	Direc. Regional Educacion Coto	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	C.T.P. Carlos Ml. Vicente C.	4	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1568044	Direc. Regional Educacion Coto	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Reparación De Los Sistemas De Vehículos Livianos	C.T.P. Carlos Ml. Vicente C.	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1569551	Direc. Regional Educacion De Sarapiqui	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	San Jose Rio Sucio(Pto.Viejo)	0	01/02/2027	31/07/2028	7/12/26, 4:00 p. m.
+1569552	Direc. Regional Educacion De Sarapiqui	Orientador 1	Sin Especialidad T-Ii	Liceo Rural Union Del Toro	0	01/02/2027	31/07/2031	8/12/26, 9:00 a. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	8/12/26, 8:30 a. m.
 1568433	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Los Diamantes (Guapiles)	0	01/02/2027	01/04/2027	7/12/26, 11:00 a. m.
+1568437	Direc. Regional Educacion Guapiles	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Los Diamantes (Guapiles)	0	01/02/2027	25/03/2027	8/12/26, 9:00 a. m.
 1568611	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Las Colinas	0	01/02/2027	30/04/2027	8/12/26, 8:30 a. m.
 1569049	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Cindea Rio Jimenez	44	01/02/2027	31/01/2028	7/12/26, 9:00 a. m.
 1569307	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Huetar (Cariari)	0	09/12/2026	28/03/2027	7/12/26, 1:00 p. m.
 1569033	Direc. Regional Educacion Liberia	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ctp Barrio Irvin	0	09/12/2026	31/01/2031	7/12/26, 8:30 a. m.
 1558683	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo De Venecia	22	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1566917	Direc. Regional Educacion Los Santos	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Llano Bonito	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
+1568367	Direc. Regional Educacion Occidente	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P Zarcero	0	01/02/2027	31/07/2032	8/12/26, 9:00 a. m.
 1568849	Direc. Regional Educacion Occidente	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	El Rosario (Rosario)	0	01/02/2027	31/01/2032	8/12/26, 8:30 a. m.
 1569345	Direc. Regional Educacion Occidente	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ens. Esp. Reh. De San Ramon	0	09/12/2026	30/07/2030	7/12/26, 1:34 p. m.
 1568356	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	La Guaria	0	01/02/2027	31/01/2031	7/12/26, 9:00 a. m.
