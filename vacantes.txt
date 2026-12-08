@@ -15,13 +15,13 @@
 1569551	Direc. Regional Educacion De Sarapiqui	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	San Jose Rio Sucio(Pto.Viejo)	0	01/02/2027	31/07/2028	7/12/26, 4:00 p. m.
 1569552	Direc. Regional Educacion De Sarapiqui	Orientador 1	Sin Especialidad T-Ii	Liceo Rural Union Del Toro	0	01/02/2027	31/07/2031	8/12/26, 9:00 a. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
+1569845	Direc. Regional Educacion Grande De Terraba	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Caña Blanca	0	01/02/2027	31/01/2032	8/12/26, 1:30 p. m.
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	8/12/26, 8:30 a. m.
 1568433	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Los Diamantes (Guapiles)	0	01/02/2027	01/04/2027	7/12/26, 11:00 a. m.
 1568437	Direc. Regional Educacion Guapiles	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Los Diamantes (Guapiles)	0	01/02/2027	25/03/2027	8/12/26, 9:00 a. m.
 1568611	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Las Colinas	0	01/02/2027	30/04/2027	8/12/26, 8:30 a. m.
 1568647	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea De Guacimo	18	01/02/2027	31/01/2028	8/12/26, 11:00 a. m.
 1569049	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	Cindea Rio Jimenez	44	01/02/2027	31/01/2028	7/12/26, 9:00 a. m.
-1569307	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Huetar (Cariari)	0	09/12/2026	28/03/2027	7/12/26, 1:00 p. m.
 1558683	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo De Venecia	22	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1569582	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea De 28 Millas	22	01/02/2027	31/01/2028	8/12/26, 12:01 p. m.
 1566917	Direc. Regional Educacion Los Santos	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Llano Bonito	6	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
@@ -32,13 +32,13 @@
 1568786	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Bocas De Nosara	3	01/02/2027	31/01/2028	8/12/26, 10:00 a. m.
 1568367	Direc. Regional Educacion Occidente	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	C.T.P Zarcero	0	01/02/2027	31/07/2032	8/12/26, 9:00 a. m.
 1568849	Direc. Regional Educacion Occidente	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	El Rosario (Rosario)	0	01/02/2027	31/01/2032	8/12/26, 8:30 a. m.
-1569345	Direc. Regional Educacion Occidente	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Ens. Esp. Reh. De San Ramon	0	09/12/2026	30/07/2030	7/12/26, 1:34 p. m.
+1569807	Direc. Regional Educacion Occidente	Conserje De Centro Educativo	Sin Especialidad T-I	Federico Salas C. (San Juan)	0	01/02/2027	03/04/2027	8/12/26, 1:30 p. m.
 1568356	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	La Guaria	0	01/02/2027	31/01/2031	7/12/26, 9:00 a. m.
 1568510	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Inglés	Liceo La Uvita	19	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
-1568698	Direc. Regional Educacion Perez Zeledon	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Republica Mexico (Cajon)	0	08/12/2026	31/01/2027	8/12/26, 8:30 a. m.
 1569727	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Informática Educativa. Informática Para I Y Ii Ciclos	Carlos Maroto Quiros	0	01/02/2027	31/01/2032	8/12/26, 11:00 a. m.
 1569732	Direc. Regional Educacion San Carlos	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	La Tigra (Tigra)	0	01/02/2027	31/01/2028	8/12/26, 11:00 a. m.
 1569736	Direc. Regional Educacion San Carlos	Conserje De Centro Educativo	Sin Especialidad T-I	La Union (Venecia)	0	01/02/2027	31/01/2028	8/12/26, 11:30 a. m.
+1569818	Direc. Regional Educacion San Carlos	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Juan Chaves Rojas (Quesada)	0	01/02/2027	31/01/2031	8/12/26, 1:30 p. m.
 1560175	Direc. Regional Educacion San Jose - Oeste	Profesor De Enseñanza Media (G. De E.)	Religión	I.E.G.B. Yanuario Quesada	4	01/02/2027	31/01/2028	8/12/26, 7:00 a. m.
 1569322	Direc. Regional Educacion Zona Norte-Norte	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Gerencia Y Produccion En Cocina	C.T.P De Guatuso	4	01/02/2027	31/01/2028	8/12/26, 8:00 a. m.
 1569323	Direc. Regional Educacion Zona Norte-Norte	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Informática Educativa .Informática Para Iii Y Iv Ciclos	C.T.P De Guatuso	20	01/02/2027	31/01/2028	8/12/26, 8:00 a. m.
