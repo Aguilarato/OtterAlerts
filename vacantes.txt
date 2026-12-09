@@ -7,6 +7,7 @@
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	8/12/26, 8:30 a. m.
 1568735	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Informática Educativa. Informática Para I Y Ii Ciclos	Huetar (Cariari)	0	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1569839	Direc. Regional Educacion Guapiles	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Campo Cuatro (Cariari)	0	01/02/2027	31/01/2031	9/12/26, 7:00 a. m.
+1570187	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Rodrigo Hernandez V.	33	01/02/2027	31/01/2028	9/12/26, 11:30 a. m.
 1569582	Direc. Regional Educacion Limon	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea De 28 Millas	22	01/02/2027	31/01/2028	8/12/26, 12:01 p. m.
 1569693	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Informática En Desarrollo Del Software	Cindea Nandayure	12	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1568849	Direc. Regional Educacion Occidente	Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	El Rosario (Rosario)	0	01/02/2027	31/01/2032	8/12/26, 8:30 a. m.
@@ -16,7 +17,6 @@
 1569824	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Francés	Col. Concepcion Daniel Flores	21	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1569848	Direc. Regional Educacion Perez Zeledon	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Santa Lucia (Pejibaye)	0	01/02/2027	31/07/2029	9/12/26, 7:00 a. m.
 1569874	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Inglés	Col. Concepcion Daniel Flores	8	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
-1569736	Direc. Regional Educacion San Carlos	Conserje De Centro Educativo	Sin Especialidad T-I	La Union (Venecia)	0	01/02/2027	31/01/2028	8/12/26, 11:30 a. m.
 1569818	Direc. Regional Educacion San Carlos	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Juan Chaves Rojas (Quesada)	0	01/02/2027	31/01/2031	8/12/26, 1:30 p. m.
 1565375	Direc. Regional Educacion San Jose - Central	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Ricardo Jimenez Oreamuno	0	01/02/2027	31/01/2032	9/12/26, 6:00 a. m.
 1568381	Direc. Regional Educacion San Jose - Central	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Omar Dengo Guerrero	0	01/02/2027	31/01/2032	9/12/26, 6:00 a. m.
