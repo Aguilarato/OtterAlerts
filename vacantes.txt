@@ -5,7 +5,6 @@
 1570232	Direc. Regional Educacion Desamparados	Asistente De Dirección Centro Educativo 2	Sin Especialidad T-Ii	Liceo De Calle Fallas	0	01/02/2027	31/01/2032	9/12/26, 12:00 p. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
 1569716	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Buenos Aires	12	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
-1569845	Direc. Regional Educacion Grande De Terraba	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Caña Blanca	0	01/02/2027	31/01/2032	8/12/26, 1:30 p. m.
 1568207	Direc. Regional Educacion Guapiles	Profesional De Servicio Civil 1 B (G.De E.)	Equipos Interdisciplinarios / Orientación	Ticaban (Rita)	0	01/02/2027	31/07/2030	8/12/26, 8:30 a. m.
 1568735	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Informática Educativa. Informática Para I Y Ii Ciclos	Huetar (Cariari)	0	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1569839	Direc. Regional Educacion Guapiles	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Campo Cuatro (Cariari)	0	01/02/2027	31/01/2031	9/12/26, 7:00 a. m.
@@ -18,5 +17,4 @@
 1569824	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Francés	Col. Concepcion Daniel Flores	21	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1569848	Direc. Regional Educacion Perez Zeledon	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Santa Lucia (Pejibaye)	0	01/02/2027	31/07/2029	9/12/26, 7:00 a. m.
 1569874	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Inglés	Col. Concepcion Daniel Flores	8	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
-1569818	Direc. Regional Educacion San Carlos	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Juan Chaves Rojas (Quesada)	0	01/02/2027	31/01/2031	8/12/26, 1:30 p. m.
 1569910	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Media (G. De E.)	Francés	Ctp De Platanar	27	01/02/2027	31/01/2028	9/12/26, 12:00 p. m.
