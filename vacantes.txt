@@ -17,3 +17,5 @@
 1569848	Direc. Regional Educacion Perez Zeledon	Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Santa Lucia (Pejibaye)	0	01/02/2027	31/07/2029	9/12/26, 7:00 a. m.
 1569874	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Media (G. De E.)	Inglés	Col. Concepcion Daniel Flores	8	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
 1569910	Direc. Regional Educacion San Carlos	Profesor De Enseñanza Media (G. De E.)	Francés	Ctp De Platanar	27	01/02/2027	31/01/2028	9/12/26, 12:00 p. m.
+1565375	Direc. Regional Educacion San Jose - Central	Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)	Inglés	Ricardo Jimenez Oreamuno	0	01/02/2027	31/01/2032	10/12/26, 6:00 a. m.
+1568381	Direc. Regional Educacion San Jose - Central	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Omar Dengo Guerrero	0	01/02/2027	31/01/2032	10/12/26, 6:00 a. m.
