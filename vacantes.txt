@@ -1,7 +1,6 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1570065	Direc. Regional Educacion Cañas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Cindea Abangares	6	01/02/2027	31/01/2028	9/12/26, 10:01 a. m.
 1570161	Direc. Regional Educacion Coto	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	C.T.P. Carlos Ml. Vicente C.	0	14/12/2026	31/01/2031	9/12/26, 1:00 p. m.
-1570238	Direc. Regional Educacion De Sarapiqui	Director De Colegio 1	Sin Especialidad T-Ii	Liceo El Paraiso	0	01/02/2027	31/01/2031	9/12/26, 12:30 p. m.
 1570232	Direc. Regional Educacion Desamparados	Asistente De Dirección Centro Educativo 2	Sin Especialidad T-Ii	Liceo De Calle Fallas	0	01/02/2027	31/01/2032	9/12/26, 12:00 p. m.
 1568447	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Colegio Santa Eduviges	2	01/02/2027	31/01/2028	8/12/26, 8:30 a. m.
 1569716	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Buenos Aires	12	01/02/2027	31/01/2028	9/12/26, 7:00 a. m.
