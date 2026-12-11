@@ -1,6 +1,4 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1570788	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Santa Cruz (Buenos Aires)	0	01/02/2027	31/01/2032	10/12/26, 11:30 a. m.
 1570837	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	C.T.P. De Osa	35	01/02/2027	06/04/2027	11/12/26, 9:30 a. m.
-1570779	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Informática Empresarial	Liceo Los Lagos	4	01/02/2027	31/01/2028	10/12/26, 11:00 a. m.
-1570735	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo Samara	3	01/02/2027	31/01/2028	10/12/26, 11:00 a. m.
 1570864	Direc. Regional Educacion Occidente	Profesor De Enseñanza Media (G. De E.)	Francés	Liceo De Chachagua	9	08/02/2027	19/03/2027	10/12/26, 12:00 p. m.
