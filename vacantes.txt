@@ -1,3 +1,2 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1570837	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	C.T.P. De Osa	35	01/02/2027	06/04/2027	11/12/26, 9:30 a. m.
-1570864	Direc. Regional Educacion Occidente	Profesor De Enseñanza Media (G. De E.)	Francés	Liceo De Chachagua	9	08/02/2027	19/03/2027	10/12/26, 12:00 p. m.
