@@ -15,6 +15,7 @@
 1572435	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Contabilidad	Ctp Santo Domingo	16	01/02/2027	31/01/2028	14/12/26, 12:30 p. m.
 1572459	Direc. Regional Educacion Heredia	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Liceo La Aurora	0	04/01/2027	31/01/2028	14/12/26, 1:30 p. m.
 1572488	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Domingo Gonzalez Perez	0	01/02/2027	31/01/2032	14/12/26, 2:00 p. m.
+1572598	Direc. Regional Educacion Heredia	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Col. Noct. Herman Lopez H.	0	15/12/2026	31/07/2031	14/12/26, 3:30 p. m.
 1571498	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Samara	3	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1571067	Direc. Regional Educacion Occidente	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Liceo Exp.Bilingue De Naranjo	9	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1571094	Direc. Regional Educacion Occidente	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Sector Angeles (Peñas Blancas)	0	08/02/2027	31/01/2031	14/12/26, 2:30 p. m.
