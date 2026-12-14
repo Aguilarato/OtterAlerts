@@ -11,3 +11,4 @@
 1571044	Direc. Regional Educacion Perez Zeledon	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Villa Mills (El Paramo)	0	01/02/2027	30/04/2027	14/12/26, 7:00 a. m.
 1571570	Direc. Regional Educacion San Carlos	Director De Enseñanza General Básica 2 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Los Llanos (Aguas Zarcas)	0	01/02/2027	31/07/2029	14/12/26, 7:00 a. m.
 1571761	Direc. Regional Educacion San Carlos	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Santa Rita (Rio Cuarto)	0	01/02/2027	30/04/2027	14/12/26, 7:00 a. m.
+1571922	Direc. Regional Educacion San Carlos	Conserje De Centro Educativo	Sin Especialidad T-I	C.T.P. Nataniel Arias Murillo	0	01/02/2027	30/11/2027	14/12/26, 7:30 a. m.
