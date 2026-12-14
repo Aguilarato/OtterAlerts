@@ -1,10 +1,10 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1571258	Direc. Regional Educacion De Sarapiqui	Profesor De Enseñanza Media (G. De E.)	Inglés	Col. Noct. De Rio Frio	8	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
-1570837	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	C.T.P. De Osa	35	01/02/2027	06/04/2027	11/12/26, 9:30 a. m.
 1570972	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Media (G. De E.)	Física	Liceo Cuatro Esquinas	12	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1570979	Direc. Regional Educacion Guapiles	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Contabilidad	Liceo Cuatro Esquinas	4	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1571512	Direc. Regional Educacion Heredia	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Liceo Santa Barbara	0	04/01/2027	28/02/2027	14/12/26, 7:00 a. m.
 1572100	Direc. Regional Educacion Heredia	Conserje De Centro Educativo	Sin Especialidad T-I	Santo Tomas (Santo Tomas)	0	01/01/2027	31/07/2031	14/12/26, 8:30 a. m.
+1572159	Direc. Regional Educacion Heredia	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Informática Educativa .Informática Para Iii Y Iv Ciclos	Ctp Ing. Carlos Pascua Zúñiga	16	01/02/2027	31/01/2028	14/12/26, 9:30 a. m.
 1571498	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Samara	3	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1571067	Direc. Regional Educacion Occidente	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Educación Para El Hogar	Liceo Exp.Bilingue De Naranjo	9	01/02/2027	31/01/2028	14/12/26, 7:00 a. m.
 1571094	Direc. Regional Educacion Occidente	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Sector Angeles (Peñas Blancas)	0	08/02/2026	31/01/2031	14/12/26, 7:00 a. m.
