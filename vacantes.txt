@@ -1,5 +1,4 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
-1571908	Administracion Regional Del Sist. Educ.	Supervisor De Educación	Sin Especialidad T-Ii	Dirección Regional De Educación Sarapiquí	0	02/01/2027	31/01/2032	14/12/26, 3:00 p. m.
 1567880	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Maurilio Alvarado V.	4	01/02/2027	31/01/2028	15/12/26, 2:00 p. m.
 1570880	Direc. Regional Educacion Cartago	Orientador Asistente	Sin Especialidad T-Ii	C.T.P. De Pacayas	0	01/02/2027	31/07/2030	15/12/26, 8:00 a. m.
 1571342	Direc. Regional Educacion Cartago	Director De Enseñanza Preescolar 2	Sin Especialidad T-Ii	J.N. Jesus Jimenez Zamora	0	01/02/2027	31/01/2032	15/12/26, 8:00 a. m.
