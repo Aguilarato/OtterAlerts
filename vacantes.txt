@@ -27,6 +27,7 @@
 1572488	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	Domingo Gonzalez Perez	0	01/02/2027	31/01/2032	14/12/26, 2:00 p. m.
 1572598	Direc. Regional Educacion Heredia	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	Col. Noct. Herman Lopez H.	0	15/12/2026	31/07/2031	14/12/26, 3:30 p. m.
 1572703	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Ciencias	Liceo Samuel Saenz Flores	15	01/02/2027	31/01/2028	15/12/26, 8:00 a. m.
+1572739	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Cleto Gonzalez Viquez(Heredia)	0	07/02/2027	31/01/2032	15/12/26, 9:00 a. m.
 1570228	Direc. Regional Educacion Los Santos	Profesor De Enseñanza Unidocente (I Y Ii Ciclos)	Sin Especialidad T-Ii	Mata De Caña	0	01/02/2027	31/01/2032	15/12/26, 7:00 a. m.
 1571252	Direc. Regional Educacion Occidente	Profesor De Enseñanza Media (G. De E.)	Estudios Sociales/Educación Cívica	C.T.P Santo Cristo De Esquipulas	6	01/02/2027	31/01/2028	14/12/26, 11:00 a. m.
 1571253	Direc. Regional Educacion Occidente	Conserje De Centro Educativo	Sin Especialidad T-I	C.T.P Santo Cristo De Esquipulas	0	01/02/2027	31/01/2032	15/12/26, 8:00 a. m.
