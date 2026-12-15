@@ -26,6 +26,5 @@
 1567876	Direc. Regional Educacion Puriscal	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Junquillo Abajo (Santiago)	0	01/02/2027	31/01/2030	14/12/26, 11:30 a. m.
 1567888	Direc. Regional Educacion Puriscal	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Religión	San Juan (Barbacoas)	0	01/02/2027	31/01/2032	15/12/26, 7:00 a. m.
 1568645	Direc. Regional Educacion Puriscal	Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)	Música/Música	Santa Cecilia	0	01/02/2027	31/07/2031	15/12/26, 7:00 a. m.
-1571922	Direc. Regional Educacion San Carlos	Conserje De Centro Educativo	Sin Especialidad T-I	C.T.P. Nataniel Arias Murillo	0	01/02/2027	30/11/2027	14/12/26, 7:30 a. m.
 1570236	Direc. Regional Educacion San Jose - Oeste	Profesor De Enseñanza Media (G. De E.)	Matemáticas	I.E.G.B. Yanuario Quesada	6	01/02/2027	31/01/2028	15/12/26, 7:00 a. m.
 1571782	Direc. Regional Educacion San Jose - Oeste	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Rehabilitacion La Pitahaya	20	01/02/2027	31/01/2028	15/12/26, 7:00 a. m.
