@@ -1,6 +1,5 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1573124	Administracion Regional Del Sist. Educ.	Asistente De Asesoría Y Supervisión	Sin Especialidad T-Ii	Dirección Regional De Educación Desamparados	0	15/01/2027	31/01/2032	16/12/26, 7:00 a. m.
-1567880	Direc. Regional Educacion Cañas	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Artes Industriales	Liceo Maurilio Alvarado V.	4	01/02/2027	31/01/2028	15/12/26, 2:00 p. m.
 1573316	Direc. Regional Educacion Cartago	Profesor De Enseñanza Media (G. De E.)	Religión	Liceo Academico Llano Los Angeles	4	01/02/2027	31/01/2028	16/12/26, 8:00 a. m.
 1573671	Direc. Regional Educacion Grande De Terraba	Profesor De Enseñanza Media (G. De E.)	Ciencias	Nocturno Pacifico Sur	15	01/02/2027	31/01/2028	16/12/26, 10:30 a. m.
 1569051	Direc. Regional Educacion Guapiles	Oficinista De Servicio Civil 1 (G. De E.)	Labores Varias De Oficina	Cindea Rio Jimenez	0	01/02/2027	31/01/2031	16/12/26, 12:30 p. m.
@@ -9,9 +8,13 @@
 1573015	Direc. Regional Educacion Guapiles	Director De Enseñanza General Básica 4 ( I Y Ii Ciclos)	Sin Especialidad T-Ii	Huetar (Cariari)	0	01/02/2027	17/03/2027	16/12/26, 7:00 a. m.
 1573777	Direc. Regional Educacion Guapiles	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Finca Formosa	0	01/02/2027	09/04/2027	16/12/26, 11:00 a. m.
 1573734	Direc. Regional Educacion Heredia	Profesor De Enseñanza Media (G. De E.)	Inglés	I.P.E.C. De Santo Domingo	5	01/02/2027	31/01/2028	16/12/26, 10:30 a. m.
+1574099	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Braulio Morales Cerv.(Heredia)	0	01/02/2027	31/01/2031	16/12/26, 2:00 p. m.
+1574116	Direc. Regional Educacion Heredia	Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)	Sin Especialidad T-Ii	Ulloa (Ulloa)	0	01/02/2027	31/01/2032	16/12/26, 2:00 p. m.
 1573438	Direc. Regional Educacion Nicoya	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Diseño Y Construcción De Muebles Y Estructuras	C.T.P. De Hojancha	16	01/02/2027	31/01/2028	16/12/26, 8:00 a. m.
 1572740	Direc. Regional Educacion Puntarenas	Profesor De Enseñanza Media (G. De E.)	Inglés	Cindea Judas	31	01/02/2027	31/01/2028	16/12/26, 8:00 a. m.
 1572812	Direc. Regional Educacion Puntarenas	Profesor De Enseñanza Media (G. De E.)	Filosofía	Liceo De Chomes	12	01/02/2027	31/01/2028	16/12/26, 8:00 a. m.
 1573572	Direc. Regional Educacion Puriscal	Cocinero	Sin Especialidad T-I	San Bosco De Mora	0	09/01/2027	13/08/2027	16/12/26, 9:30 a. m.
 1573597	Direc. Regional Educacion Puriscal	Profesor De Enseñanza Media (G. De E.)	Matemáticas	Liceo Nuevo De Puriscal	13	01/02/2027	31/01/2028	16/12/26, 10:00 a. m.
+1574047	Direc. Regional Educacion Puriscal	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Corno Francés	Escuelas De Musica Puriscal	4	01/02/2027	31/01/2028	16/12/26, 2:00 p. m.
+1574107	Direc. Regional Educacion Puriscal	Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)	Música/Trombón	Escuelas De Musica Puriscal	40	01/02/2027	31/01/2028	16/12/26, 2:00 p. m.
 1569699	Direc. Regional Educacion San Jose - Norte	Auxiliar De Vigilancia De Centro Educativo	Sin Especialidad T-I	J.N. Roberto Cantillano	0	10/12/2026	31/07/2031	16/12/26, 8:00 a. m.
