@@ -1,3 +1,3 @@
 # vacante	regional	clasePuesto	especialidad	institucion	lecciones	rige	vence	detectada
 1575932	Direc. Regional Educacion Alajuela	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Rincon De Cacao (Tambor)	0	01/01/2027	31/01/2032	28/12/26, 7:00 a. m.
-1574530	Direc. Regional Educacion Occidente	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Liceo Ntra.Sra De Los Angeles	0	21/12/2026	31/07/2030	18/12/26, 10:00 a. m.
+1574530	Direc. Regional Educacion Occidente	Oficial De Seguridad De Servicio Civil 1	Sin Especialidad T-I	Liceo Ntra.Sra De Los Angeles	0	05/01/2027	31/07/2030	28/12/26, 9:00 a. m.
